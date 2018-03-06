@@ -4,7 +4,7 @@
 * Primary Message (ex. "Do you know tenants have rights?" "Filling out an Answer is a right.") 
 * Getting Started- **bullet point --> Don't start until you have NTQ and Summons & Complaint**
 * **"Your" Name instead of "Tenant Name"**
-*  **Directions in Questions** (is it in S&C?)
+*  **Directions in Questions** 
 * **Upcoming Court Date**
      *  remove instruction
      * (1) please comeback/ Link to MassLegalHelp (you're not ready)
