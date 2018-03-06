@@ -35,4 +35,19 @@ _Insights:_
 * show immediate output for rescheduled dates
   
 
-### 3/5/18 - MM - (6) 
+### 3/5/18 - MM - (2 users)
+_Emmanuela_
+* did not watch video
+* claimed jury trial
+* not clear what all that apply meant
+* LL choices unclear
+
+
+_Donna_
+* did not watch video
+* unsure to check upcoming court date (extended to the 29th)
+* waived jury trial
+* reason of eviction- NTQ says she owes rent, but tenant claims not the amount LL claims and was charged late fees
+* did not receive in writing of where bank is
+* Key concepts from clinic: NTQ/SC claimed too much $, LL didn't say which bank for the security deposit, charged late fees not on lease, tenancy termination (timeline)
+* "LL was extorting her for money" "LL claimed didn't get checks but she cleared with the bank"
