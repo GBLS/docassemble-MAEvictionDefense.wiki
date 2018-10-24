@@ -39,10 +39,49 @@ See below; this is what I had in mind but I am sure there are lots of other ways
 Alternatively, your cron job could be responsible for calling `mark_task_as_performed()` at the appropriate date and time.
 two-stage interview 
 modules:
- - docassemble.base.util
+  - docassemble.base.util
 ---
 mandatory: True
 code: |
+  if not task_performed('fruit_stage'):
+    favorite_fruit
+    favorite_apple
+    if returning_user(minutes=1):
+      mark_task_as_performed('fruit_stage')
+    else:
+      final_fruit_screen
+  if not task_performed('veggies_stage'):
+    favorite_vegetable
+    favorite_potato
+    final_vegetable_screen
+---
+question: |
+  What is your favorite fruit?
+fields:
+  - Fruit: favorite_fruit
+---
+question: |
+  What is your favorite apple?
+fields:
+  - Fruit: favorite_apple
+---
+event: final_fruit_screen
+question: |
+  You like ${ favorite_fruit }.
+---
+question: |
+  What is your favorite vegetable?
+fields:
+  - Fruit: favorite_vegetable
+---
+question: |
+  What is your favorite potato?
+fields:
+  - Fruit: favorite_potato
+---
+event: final_vegetable_screen
+question: |
+  You like ${ favorite_vegetable }.
 
 Quinten Steenhuis [9:53 PM]
 thanks, this is helpful
