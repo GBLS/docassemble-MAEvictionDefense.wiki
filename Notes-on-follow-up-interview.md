@@ -16,13 +16,13 @@ Quinten Steenhuis [9:04 PM]
 okay, so it sounds like when the first stage of the interview is done, i should set a task to complete, and then again for each follow-up stage. Then, to get the user back in to the interview, i use interview_url() in the email/text message.
 
 would it be something like:
-`
+```
 ---
 mandatory: ${ task_performed(first_step) }
 question: |
  here is the motion
 attachments:
-`
+```
 
 i'm already making use of the cron functionality to send reminder emails, which made me realize i could use it for this follow-up motion too. (edited)
 
@@ -38,6 +38,7 @@ See below; this is what I had in mind but I am sure there are lots of other ways
 
 Alternatively, your cron job could be responsible for calling `mark_task_as_performed()` at the appropriate date and time.
 two-stage interview 
+```
 modules:
   - docassemble.base.util
 ---
@@ -82,6 +83,7 @@ fields:
 event: final_vegetable_screen
 question: |
   You like ${ favorite_vegetable }.
+```
 
 Quinten Steenhuis [9:53 PM]
 thanks, this is helpful
