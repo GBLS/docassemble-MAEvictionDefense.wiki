@@ -21,3 +21,9 @@ Add in two more defaults for discovery:
 
 * witnesses
 * all rental documents
+
+* explain what common areas means
+* put in "i don't know" option for the dates
+* Turn the move-in date into an open text field? but maybe we use it for interest on deposit/lmr?
+
+Metro Housing Boston is a good place to make the interview available at a convenient location.
