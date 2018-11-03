@@ -29,7 +29,7 @@ _Observations:_
 _Suggestions:_
 - saw misspelling in Discovery docs ("tennancy")
 
-## ll/2/18
+## 11/2/18
 
 _Observations:_
 - tenant heard about clinic through mailing, only came to avoid difficulties with mailing/filing forms
@@ -56,3 +56,9 @@ _Notes for Law Students:_
 - click "these forms" for the generated interviews 
 - let tenant keep Motion to Compel in case
 - no need to premise that we're testing out a new system with the tenant; purpose is to speed up process / serve more tenants from the law student's end
+
+_Tenant Feedback:_
+- felt she could complete the interview system on her own at home
+- transportation difficulty getting to Cambridge; suggested working with MetroHousing Boston because that's more accessible to her
+- would've gone to the first court date if she didn't receive the clinic letter
+- mainly came to help with filing
