@@ -40,4 +40,4 @@ Metro Housing Boston is a good place to make the interview available at a conven
 - reinforcement/double questions:
   * dialogue on the side of conditions
   * at the end of conditions, "remember it could be anything in the last 6 months / are you sure there were no bad conditions at all?"
-  * language of problems that could occur with mailing
+  * language on problems that could occur with mailing
