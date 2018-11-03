@@ -27,3 +27,15 @@ Add in two more defaults for discovery:
 * Turn the move-in date into an open text field? but maybe we use it for interest on deposit/lmr?
 
 Metro Housing Boston is a good place to make the interview available at a convenient location.
+
+Additional notes (RP):
+
+- plain language review and translations on notification alerts/descriptions
+- Transferring Courts: not always accessible (show court directions); MassCourts link for reminders?
+- Reason on NTQ not easy to find
+- if don't know when NTQ was received, say date on NTQ
+- You may have a defense screen: "Your LL **may** have made a mistake" (to avoid tenants claiming to a judge there was a mistake)
+- reinforcement/double questions:
+  * dialogue on the side of conditions
+  * at the end of conditions, "remember it could be anything in the last 6 months / are you sure there were no bad conditions at all?"
+- language of problems that could occur with mailing
