@@ -1,3 +1,5 @@
+## 11/2/18
+
 On jury trial explanation:
 * Take out time? Add in "better chance to get a lawyer."
 
@@ -28,7 +30,7 @@ Add in two more defaults for discovery:
 
 Metro Housing Boston is a good place to make the interview available at a convenient location.
 
-Additional notes (RP):
+## Additional notes (RP):
 
 - plain language review and translations on notification alerts/descriptions
 - Transferring Courts: not always accessible (show court directions); MassCourts link for reminders?
@@ -38,4 +40,4 @@ Additional notes (RP):
 - reinforcement/double questions:
   * dialogue on the side of conditions
   * at the end of conditions, "remember it could be anything in the last 6 months / are you sure there were no bad conditions at all?"
-- language of problems that could occur with mailing
+  * language of problems that could occur with mailing
