@@ -1,5 +1,5 @@
 # **East Boston:**
-## 2/21/18 - (2) Tenants in need of assistance for A&D
+## 2/21/18 
 * clicked "expert"
 * claimed jury trial mainly because of description that it includes a pool of your peers that can relate to you
 * CPA was not clear (simplify laws)
@@ -21,7 +21,7 @@ _Suggestions:_
 
 
 # **Jamaica Plain:**
-## 2/27/18 - (3) Tenants from organized building, 6 Humphreys St, facing eviction
+## 2/27/18 - (3) Tenants from organized building
 _Questions/Observations:_
 * Corporation? 10 houses, LL and father, rental agency
 * NTQ says they don't owe anything, just evicting, $0 rent owed--> felt like there was no option
